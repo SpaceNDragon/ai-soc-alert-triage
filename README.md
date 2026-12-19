@@ -14,8 +14,16 @@ SOC analysts face heavy alert fatigue from manually copying IPs and hashes into 
 - **Live Threat Intelligence:** Automated reputation checks via AbuseIPDB and VirusTotal v3 with graceful fallback when optional keys are omitted.
 - **MITRE ATT&CK Mapping & Playbooks:** Outputs structured verdict, severity, ATT&CK tactics/technique IDs, containment checklists, follow-up SIEM hunt queries, and a downloadable `.md` incident report.
 
-## Demo Screenshot
-![Dashboard Screenshot](screenshots/dashboard1.png,screenshots/dashboard2.png,screenshots/dashboard3.png,screenshots/dashboard4.png,screenshots/dashboard5.png,screenshots/dashboard6.png,screenshots/dashboard7.png)
+## Demo Screenshots
+
+### 1. AI Triage Verdict, Executive Summary & Decoded PowerShell
+![AI Triage Verdict and Decoded PowerShell](screenshots/dashboard6.png)
+
+### 2. MITRE ATT&CK Mapping, Containment Playbook & SIEM Hunt Queries
+![MITRE ATT&CK Mapping and SIEM Hunt Queries](screenshots/dashboard7.png)
+
+### 3. Multi-Source Alert Input (Sample, Upload, or Raw JSON)
+![Raw JSON Alert Input](screenshots/dashboard3.png)
 
 
 ## Quick Start
