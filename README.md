@@ -15,7 +15,8 @@ SOC analysts face heavy alert fatigue from manually copying IPs and hashes into 
 - **MITRE ATT&CK Mapping & Playbooks:** Outputs structured verdict, severity, ATT&CK tactics/technique IDs, containment checklists, follow-up SIEM hunt queries, and a downloadable `.md` incident report.
 
 ## Demo Screenshot
-![Dashboard Screenshot](screenshots/dashboard1.png)
+![Dashboard Screenshot](screenshots/dashboard1.png,screenshots/dashboard2.png,screenshots/dashboard3.png,screenshots/dashboard4.png,screenshots/dashboard5.png,screenshots/dashboard6.png,screenshots/dashboard7.png)
+
 
 ## Quick Start
 
